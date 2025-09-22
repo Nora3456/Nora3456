@@ -1,0 +1,1 @@
+Hi, im Nora. Im learning python.
